@@ -70,14 +70,12 @@ tags (Rust版)の元になったPython版。
 
 [リポジトリ](https://github.com/solidcopy/oreno)
 
-作りかけで止まっている文書作成ツール。
+開発中の文書作成ツール。
 
 技術要素
 
-- Rust
-- CLIアプリケーション
+- React/Next.js
 - ファイル操作
-- 言語パーサー
 
 ## 連絡先
 
