@@ -1,0 +1,7 @@
+hooks/block-git-push.sh
+hooks/block-rm-rf.sh
+skills/ask-unclear-spec
+skills/forbid-operation
+skills/library-investigation
+skills/question-answer-format
+CLAUDE.md
